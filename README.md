@@ -1,13 +1,13 @@
 **Best with:** Java 21 · Spring Boot · MySQL · Docker · GitHub Actions  
 **Familiar with:** TypeScript · React · React Native for Vega · Python · agentic AI · Amazon Bedrock · DuckDB · PostgreSQL / Supabase · Kafka · RabbitMQ
 
-> 💡 **TL;DR** · I am a software engineer. The work starts above the code: I gather the requirements, talk with the client, prepare the infrastructure and design the solution. I am fullstack, and I build agentic AI. Since 2 November 2026 I do this at LambdaLoopers. At STEL Order, from October 2025 to October 2026, I went from intern to a permanent contract in three months and shipped a module from scratch that customers use in production. At HackSpain 2026 my team built X-Ray in under 36 hours. It is a financial health score for SMEs, and its credit limit engine cut the line before 70 of 81 deterioration events.
+> 💡 **TL;DR** · I am a software engineer. The work starts above the code: I gather the requirements, talk with the client, prepare the infrastructure and design the solution. I am fullstack, and I build agentic AI. Since 2 November 2026 I do this remotely at LambdaLoopers. At STEL Order, from October 2025 to October 2026, I went from intern to a permanent contract in three months and shipped a module from scratch that customers use in production. At HackSpain 2026 my team built X-Ray in under 36 hours. It is a financial health score for SMEs, and its credit limit engine cut the line before 70 of 81 deterioration events.
 
 ---
 
 ## About Francisco
 
-I am Francisco Moreno Sánchez, a software engineer from Murcia, Spain. Since 2 November 2026 I work at [LambdaLoopers](https://lambdaloopers.com/), a technology partner in Barcelona that builds digital solutions for companies. I take a piece of work from the client's requirement to a running system: the conversation, the infrastructure, the design and the code. I am fullstack, and I build agentic AI as well as classical services. From October 2025 to October 2026 I worked at [STEL Order](https://www.stelorder.com/), a management platform that thousands of small and medium businesses use every day. I started as an intern in October 2025 and received a permanent contract in January 2026. I built Java 21 microservices, added features to a long-lived monolith, and worked on the accounting module. I finish my Computer Science degree at the University of Murcia in 2027. I work in Spanish, English and French at professional level.
+I am Francisco Moreno Sánchez, a software engineer from Murcia, Spain. Since 2 November 2026 I work remotely at [LambdaLoopers](https://lambdaloopers.com/), a technology partner in Barcelona that builds digital solutions for companies. I take a piece of work from the client's requirement to a running system: the conversation, the infrastructure, the design and the code. I am fullstack, and I build agentic AI as well as classical services. From October 2025 to October 2026 I worked at [STEL Order](https://www.stelorder.com/), a management platform that thousands of small and medium businesses use every day. I started as an intern in October 2025 and received a permanent contract in January 2026. I built Java 21 microservices, added features to a long-lived monolith, and worked on the accounting module. I finish my Computer Science degree at the University of Murcia in 2027. I work in Spanish, English and French at professional level.
 
 Portfolio: [wall3n.github.io](https://wall3n.github.io/) · CV: [English PDF](https://wall3n.github.io/assets/cv/francisco-moreno-sanchez-cv-en.pdf)
 
@@ -40,7 +40,7 @@ Portfolio: [wall3n.github.io](https://wall3n.github.io/) · CV: [English PDF](ht
 
 ### Experience (TL;DR)
 
-- **Software Engineer / [LambdaLoopers](https://lambdaloopers.com/)** · *Nov 2026 to present.* Client work from the requirement to the running system: the conversation, the infrastructure, the solution design and the implementation. Fullstack, including agentic AI.
+- **Software Engineer / [LambdaLoopers](https://lambdaloopers.com/)** · *2 Nov 2026 to present.* Remote.
 - **Software Engineer / STEL Order** · *Jan 2026 to Oct 2026.* Java 21 microservices, the accounting module, the product label module and features on a monolith with zero-downtime deploys. Spring Boot, Spring Data JPA, MySQL, Docker, GitHub Actions.
 - **Software Engineer, Intern / STEL Order** · *Oct 2025 to Dec 2025.* Built a REST service from scratch: authentication, role-based access, Flyway migrations and container deployment. Wrote the CI/CD pipeline: build, integration tests and automated image publication. Spring Security, JWT, Flyway, Testcontainers, JUnit 5.
 - **BSc Computer Science / University of Murcia** · *2023 to 2027.*
